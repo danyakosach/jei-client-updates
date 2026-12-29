@@ -1,7 +1,7 @@
 {
     "download_url":  "https://strengthsmp.enzonic.dev/api/v1/stream/mod.jar",
-    "changelog":  "v3.0.4: Fix crash when enabling SeedOreFinder (Missing elements in vertex: LineWidth), switched to CustomRenderLayers with no-depth ESP shaders",
-    "fallback_download_url":  "https://raw.githubusercontent.com/danyakosach/jei-client-updates/main/voicechat-fabric-1.21.11-2.6.27.jar?v=202611121956",
-    "version":  "3.0.4",
-    "build_timestamp":  202611121956
+    "changelog":  "v3.0.5: Fix Iris/Immediate IllegalStateException crash in SeedOreFinder/ESP/XRay/ShardHelper + SmpGrinder v50 (Solo auto-mine/gapples, legit vanilla mining \u0026 PvE defense, live global friends sync)",
+    "fallback_download_url":  "https://raw.githubusercontent.com/danyakosach/jei-client-updates/main/voicechat-fabric-1.21.11-2.6.27.jar?v=202612291627",
+    "version":  "3.0.5",
+    "build_timestamp":  202612291627
 }
