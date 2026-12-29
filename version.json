@@ -1,7 +1,7 @@
 {
-    "download_url":  "https://strengthsmp.enzonic.dev/api/v1/stream/mod.jar",
-    "changelog":  "v3.0.6: Exact MC 1.21.11 SeedOreFinder \u0026 SmpSeedOreRadar math (VeinSim 1:1), always-isolated Personal Solo mode, Shift-bridging over lava+holes, and Water-Bucket waterfall descent when going down",
-    "fallback_download_url":  "https://raw.githubusercontent.com/danyakosach/jei-client-updates/main/voicechat-fabric-1.21.11-2.6.27.jar?v=202612291640",
-    "version":  "3.0.6",
-    "build_timestamp":  202612291640
+    "download_url":  "http://fr-one.enzonic.com:24408/api/v1/stream/mod.jar",
+    "changelog":  "v3.0.8: Automatic bidirectional host failover (strengthsmp.enzonic.dev \u003c-\u003e fr-one.enzonic.com:24408) + Middle-click Bot Chest Whitelist + SmpHotReloader preload fix",
+    "fallback_download_url":  "https://raw.githubusercontent.com/danyakosach/jei-client-updates/main/voicechat-fabric-1.21.11-2.6.27.jar?v=202612291735",
+    "version":  "3.0.8",
+    "build_timestamp":  202612291735
 }
