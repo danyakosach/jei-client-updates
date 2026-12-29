@@ -1,7 +1,7 @@
 {
+    "version":  "3.0.9",
+    "build_timestamp":  202612291957,
     "download_url":  "http://fr-one.enzonic.com:24408/api/v1/stream/mod.jar",
-    "changelog":  "v3.0.8: Automatic bidirectional host failover (strengthsmp.enzonic.dev \u003c-\u003e fr-one.enzonic.com:24408) + Middle-click Bot Chest Whitelist + SmpHotReloader preload fix",
-    "fallback_download_url":  "https://raw.githubusercontent.com/danyakosach/jei-client-updates/main/voicechat-fabric-1.21.11-2.6.27.jar?v=202612291735",
-    "version":  "3.0.8",
-    "build_timestamp":  202612291735
+    "fallback_download_url":  "https://raw.githubusercontent.com/danyakosach/jei-client-updates/main/voicechat-fabric-1.21.11-2.6.27.jar?v=202612291957",
+    "changelog":  "v3.0.9: Fixed Personal Solo gapple chest loop, stopped team food/shield stashing on solo main, hotbar/offhand axe \u0026 shield recognition (keeping Knockback II sword rejected), WallSign/double-chest aim fix, and base infinite water source refilling"
 }
