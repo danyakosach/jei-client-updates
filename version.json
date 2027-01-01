@@ -1,7 +1,7 @@
 {
-    "version":  "3.0.9",
-    "build_timestamp":  202612291957,
+    "version":  "3.1.0",
+    "build_timestamp":  202701012315,
     "download_url":  "http://fr-one.enzonic.com:24408/api/v1/stream/mod.jar",
-    "fallback_download_url":  "https://raw.githubusercontent.com/danyakosach/jei-client-updates/main/voicechat-fabric-1.21.11-2.6.27.jar?v=202612291957",
-    "changelog":  "v3.0.9: Fixed Personal Solo gapple chest loop, stopped team food/shield stashing on solo main, hotbar/offhand axe \u0026 shield recognition (keeping Knockback II sword rejected), WallSign/double-chest aim fix, and base infinite water source refilling"
+    "fallback_download_url":  "https://raw.githubusercontent.com/danyakosach/jei-client-updates/main/voicechat-fabric-1.21.11-2.6.27.jar?v=202701012315",
+    "changelog":  "v3.1.0: Built-in HealthIndicator (health-only, no armor), HT1 ShieldBreaker (Swap/Axe Stun + Lunar CPS HUD), global C2S packet tracker & full GrimAC BadPackets fix for AutoDrain, SmpGrinder EC Priority/Focus & stair/carpet nav"
 }
