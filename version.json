@@ -1,7 +1,7 @@
 {
-    "version":  "3.1.1",
-    "build_timestamp":  202701021245,
+    "version":  "3.1.2",
+    "build_timestamp":  202701021515,
     "download_url":  "http://fr-one.enzonic.com:24408/api/v1/stream/mod.jar",
-    "fallback_download_url":  "https://raw.githubusercontent.com/danyakosach/jei-client-updates/main/voicechat-fabric-1.21.11-2.6.27.jar?v=202701021245",
-    "changelog":  "v3.1.1: Added VaultPredictor (MC 1.21.11 Ominous Vault RandomSequence Heavy Core predictor, live ejection auto-sync, Ominous Vault ESP, .vseed/.vstep/.vtest/.vverify commands)"
+    "fallback_download_url":  "https://raw.githubusercontent.com/danyakosach/jei-client-updates/main/voicechat-fabric-1.21.11-2.6.27.jar?v=202701021515",
+    "changelog":  "v3.1.2: Fixed deleted friends returning from shared D:\\SmpSwarmLogs\\friends.txt on reload/restart + normalizeName fix in FriendsManager"
 }
