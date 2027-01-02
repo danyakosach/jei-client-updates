@@ -1,7 +1,7 @@
 {
-    "version":  "3.1.2",
-    "build_timestamp":  202701021515,
+    "version":  "3.1.3",
+    "build_timestamp":  202701021540,
     "download_url":  "http://fr-one.enzonic.com:24408/api/v1/stream/mod.jar",
-    "fallback_download_url":  "https://raw.githubusercontent.com/danyakosach/jei-client-updates/main/voicechat-fabric-1.21.11-2.6.27.jar?v=202701021515",
-    "changelog":  "v3.1.2: Fixed deleted friends returning from shared D:\\SmpSwarmLogs\\friends.txt on reload/restart + normalizeName fix in FriendsManager"
+    "fallback_download_url":  "https://raw.githubusercontent.com/danyakosach/jei-client-updates/main/voicechat-fabric-1.21.11-2.6.27.jar?v=202701021540",
+    "changelog":  "v3.1.3: All HT1 modes locked strictly to OWNER only (AutoInstaCart, AutoXBowCart, ShieldBreaker + Stun, AutoDrain, MaceHelper); rebuilt HT1 Legit Smart MaceHelper with Vertex SMP vanilla Mace CD awareness, bit-exact 1.21.11 net damage model, 1-hit adaptive server calibration, Lethal/High-Damage/Webbed smart gate, and Damage HUD"
 }
